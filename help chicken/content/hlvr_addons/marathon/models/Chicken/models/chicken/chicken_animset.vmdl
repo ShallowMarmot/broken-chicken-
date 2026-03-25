@@ -1,0 +1,1079 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc28:version{fb63b6ca-f435-4aa0-a2c7-c66ddc651dca} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			
+			{
+				_class = "BoneMarkupList"
+				children = 
+				[
+				]
+				bone_cull_type = "None"
+			},
+			
+			{
+				_class = "RenderMeshList"
+				children = 
+				[
+					
+					{
+						_class = "RenderMeshFile"
+						name = "chicken"
+						filename = "models/chicken/chicken_animset_chicken.dmx"
+					},
+				]
+			},
+			
+			{
+				_class = "Skeleton"
+				children = 
+				[
+					
+					{
+						_class = "Bone"
+						name = "root_motion"
+						origin = 
+						[
+							0.000000,
+							0.000000,
+							0.000000,
+						]
+						angles = 
+						[
+							0.000000,
+							89.999990,
+							89.999990,
+						]
+						do_not_discard = true
+						children = 
+						[
+							
+							{
+								_class = "Bone"
+								name = "root"
+								origin = 
+								[
+									0.000000,
+									7.203430,
+									-2.010963,
+								]
+								angles = 
+								[
+									0.000000,
+									0.000000,
+									0.000000,
+								]
+								do_not_discard = true
+								children = 
+								[
+									
+									{
+										_class = "Bone"
+										name = "spine0"
+										origin = 
+										[
+											0.000000,
+											-0.000002,
+											0.000000,
+										]
+										angles = 
+										[
+											-77.934810,
+											89.999960,
+											90.094600,
+										]
+										do_not_discard = true
+										children = 
+										[
+											
+											{
+												_class = "Bone"
+												name = "spine1"
+												origin = 
+												[
+													2.070506,
+													0.000000,
+													0.000000,
+												]
+												angles = 
+												[
+													0.012756,
+													7.748599,
+													0.007326,
+												]
+												do_not_discard = true
+												children = 
+												[
+													
+													{
+														_class = "Bone"
+														name = "clav_L"
+														origin = 
+														[
+															2.524682,
+															0.935233,
+															1.082897,
+														]
+														angles = 
+														[
+															-31.806240,
+															-154.433900,
+															116.267400,
+														]
+														do_not_discard = true
+														children = 
+														[
+															
+															{
+																_class = "Bone"
+																name = "wing_0_L"
+																origin = 
+																[
+																	1.858824,
+																	-0.000004,
+																	-0.000010,
+																]
+																angles = 
+																[
+																	-38.005720,
+																	6.349895,
+																	160.387900,
+																]
+																do_not_discard = true
+																children = 
+																[
+																	
+																	{
+																		_class = "Bone"
+																		name = "wing_1_L"
+																		origin = 
+																		[
+																			2.528920,
+																			0.000001,
+																			0.000022,
+																		]
+																		angles = 
+																		[
+																			-0.000017,
+																			22.683610,
+																			-0.000026,
+																		]
+																		do_not_discard = true
+																		children = 
+																		[
+																			
+																			{
+																				_class = "Bone"
+																				name = "wing_2_L"
+																				origin = 
+																				[
+																					2.787631,
+																					0.000001,
+																					0.000035,
+																				]
+																				angles = 
+																				[
+																					-0.000002,
+																					0.000001,
+																					-0.000002,
+																				]
+																				do_not_discard = true
+																			},
+																		]
+																	},
+																]
+															},
+														]
+													},
+													
+													{
+														_class = "Bone"
+														name = "neck_0"
+														origin = 
+														[
+															1.989077,
+															-0.000002,
+															0.000000,
+														]
+														angles = 
+														[
+															-0.085479,
+															-57.780240,
+															-0.053877,
+														]
+														do_not_discard = true
+														children = 
+														[
+															
+															{
+																_class = "Bone"
+																name = "neck_1"
+																origin = 
+																[
+																	1.486025,
+																	-0.000002,
+																	0.000000,
+																]
+																angles = 
+																[
+																	0.000003,
+																	-20.541890,
+																	0.000014,
+																]
+																do_not_discard = true
+																children = 
+																[
+																	
+																	{
+																		_class = "Bone"
+																		name = "neck_2"
+																		origin = 
+																		[
+																			1.554925,
+																			0.000003,
+																			0.000000,
+																		]
+																		angles = 
+																		[
+																			0.000000,
+																			17.248470,
+																			0.000001,
+																		]
+																		do_not_discard = true
+																		children = 
+																		[
+																			
+																			{
+																				_class = "Bone"
+																				name = "head"
+																				origin = 
+																				[
+																					1.041222,
+																					-0.000004,
+																					0.000000,
+																				]
+																				angles = 
+																				[
+																					0.000004,
+																					65.159100,
+																					0.000002,
+																				]
+																				do_not_discard = true
+																				children = 
+																				[
+																					
+																					{
+																						_class = "Bone"
+																						name = "headTopFront_0"
+																						origin = 
+																						[
+																							1.238695,
+																							-0.661800,
+																							0.000000,
+																						]
+																						angles = 
+																						[
+																							-0.000004,
+																							-65.229340,
+																							180.000000,
+																						]
+																						do_not_discard = true
+																						children = 
+																						[
+																							
+																							{
+																								_class = "Bone"
+																								name = "headTopFront_1"
+																								origin = 
+																								[
+																									0.356413,
+																									0.000003,
+																									-0.000000,
+																								]
+																								angles = 
+																								[
+																									0.000013,
+																									5.129938,
+																									-0.000004,
+																								]
+																								do_not_discard = true
+																							},
+																						]
+																					},
+																					
+																					{
+																						_class = "Bone"
+																						name = "headTopBack_0"
+																						origin = 
+																						[
+																							0.412245,
+																							-0.905130,
+																							0.000000,
+																						]
+																						angles = 
+																						[
+																							-0.000006,
+																							-95.836610,
+																							180.000000,
+																						]
+																						do_not_discard = true
+																						children = 
+																						[
+																							
+																							{
+																								_class = "Bone"
+																								name = "headTopBack_1"
+																								origin = 
+																								[
+																									0.531376,
+																									-0.000022,
+																									-0.000000,
+																								]
+																								angles = 
+																								[
+																									-0.000004,
+																									26.945670,
+																									0.000000,
+																								]
+																								do_not_discard = true
+																							},
+																						]
+																					},
+																					
+																					{
+																						_class = "Bone"
+																						name = "eye_L"
+																						origin = 
+																						[
+																							0.759026,
+																							-0.203301,
+																							0.459206,
+																						]
+																						angles = 
+																						[
+																							-0.000003,
+																							-89.768810,
+																							180.000000,
+																						]
+																						do_not_discard = true
+																					},
+																					
+																					{
+																						_class = "Bone"
+																						name = "beak"
+																						origin = 
+																						[
+																							1.072040,
+																							0.281250,
+																							0.000000,
+																						]
+																						angles = 
+																						[
+																							-0.093605,
+																							10.345480,
+																							0.050395,
+																						]
+																						do_not_discard = true
+																						children = 
+																						[
+																							
+																							{
+																								_class = "Bone"
+																								name = "gobbler_0_L"
+																								origin = 
+																								[
+																									0.206559,
+																									0.222049,
+																									0.235244,
+																								]
+																								angles = 
+																								[
+																									0.074096,
+																									74.123080,
+																									103.301700,
+																								]
+																								do_not_discard = true
+																								children = 
+																								[
+																									
+																									{
+																										_class = "Bone"
+																										name = "gobbler_1_L"
+																										origin = 
+																										[
+																											0.451558,
+																											0.000010,
+																											0.000031,
+																										]
+																										angles = 
+																										[
+																											0.422873,
+																											-0.099392,
+																											-0.090254,
+																										]
+																										do_not_discard = true
+																									},
+																								]
+																							},
+																							
+																							{
+																								_class = "Bone"
+																								name = "gobbler_0_R"
+																								origin = 
+																								[
+																									0.205789,
+																									0.221627,
+																									-0.236307,
+																								]
+																								angles = 
+																								[
+																									-0.074091,
+																									-105.876900,
+																									103.149200,
+																								]
+																								do_not_discard = true
+																								children = 
+																								[
+																									
+																									{
+																										_class = "Bone"
+																										name = "gobbler_1_R"
+																										origin = 
+																										[
+																											-0.451520,
+																											-0.000009,
+																											-0.000031,
+																										]
+																										angles = 
+																										[
+																											0.422879,
+																											-0.099386,
+																											-0.090253,
+																										]
+																										do_not_discard = true
+																									},
+																								]
+																							},
+																						]
+																					},
+																					
+																					{
+																						_class = "Bone"
+																						name = "eye_R"
+																						origin = 
+																						[
+																							0.759026,
+																							-0.203302,
+																							-0.459206,
+																						]
+																						angles = 
+																						[
+																							-0.000003,
+																							-89.768810,
+																							180.000000,
+																						]
+																						do_not_discard = true
+																					},
+																				]
+																			},
+																		]
+																	},
+																]
+															},
+														]
+													},
+													
+													{
+														_class = "Bone"
+														name = "clav_R"
+														origin = 
+														[
+															2.524679,
+															0.931403,
+															-1.086184,
+														]
+														angles = 
+														[
+															-31.718820,
+															25.678870,
+															116.053200,
+														]
+														do_not_discard = true
+														children = 
+														[
+															
+															{
+																_class = "Bone"
+																name = "wing_0_R"
+																origin = 
+																[
+																	-1.858824,
+																	-0.000007,
+																	0.000003,
+																]
+																angles = 
+																[
+																	-38.005700,
+																	6.349920,
+																	160.387900,
+																]
+																do_not_discard = true
+																children = 
+																[
+																	
+																	{
+																		_class = "Bone"
+																		name = "wing_1_R"
+																		origin = 
+																		[
+																			-2.528914,
+																			-0.000002,
+																			-0.000016,
+																		]
+																		angles = 
+																		[
+																			-0.000007,
+																			22.683620,
+																			0.000006,
+																		]
+																		do_not_discard = true
+																		children = 
+																		[
+																			
+																			{
+																				_class = "Bone"
+																				name = "wing_2_R"
+																				origin = 
+																				[
+																					-2.787626,
+																					-0.000002,
+																					-0.000026,
+																				]
+																				angles = 
+																				[
+																					0.000003,
+																					-0.000001,
+																					0.000002,
+																				]
+																				do_not_discard = true
+																			},
+																		]
+																	},
+																]
+															},
+														]
+													},
+												]
+											},
+										]
+									},
+									
+									{
+										_class = "Bone"
+										name = "pelvis"
+										origin = 
+										[
+											0.000000,
+											-0.000000,
+											0.000000,
+										]
+										angles = 
+										[
+											86.589640,
+											-90.000000,
+											90.000000,
+										]
+										do_not_discard = true
+										children = 
+										[
+											
+											{
+												_class = "Bone"
+												name = "pelvic0"
+												origin = 
+												[
+													1.707843,
+													-0.000001,
+													-0.000000,
+												]
+												angles = 
+												[
+													0.000012,
+													-27.526240,
+													0.000018,
+												]
+												do_not_discard = true
+												children = 
+												[
+													
+													{
+														_class = "Bone"
+														name = "pelvic1"
+														origin = 
+														[
+															1.151069,
+															0.000001,
+															-0.000000,
+														]
+														angles = 
+														[
+															0.000001,
+															-12.831230,
+															0.000014,
+														]
+														do_not_discard = true
+													},
+												]
+											},
+											
+											{
+												_class = "Bone"
+												name = "leg_0_L"
+												origin = 
+												[
+													0.495991,
+													0.553576,
+													-1.464116,
+												]
+												angles = 
+												[
+													13.991870,
+													142.537800,
+													152.141500,
+												]
+												do_not_discard = true
+												children = 
+												[
+													
+													{
+														_class = "Bone"
+														name = "leg_1_L"
+														origin = 
+														[
+															2.674547,
+															-0.000003,
+															0.000000,
+														]
+														angles = 
+														[
+															0.000001,
+															58.783010,
+															0.000002,
+														]
+														do_not_discard = true
+														children = 
+														[
+															
+															{
+																_class = "Bone"
+																name = "leg_2_L"
+																origin = 
+																[
+																	3.131387,
+																	0.000000,
+																	-0.000000,
+																]
+																angles = 
+																[
+																	-4.584148,
+																	-24.765270,
+																	-165.928100,
+																]
+																do_not_discard = true
+																children = 
+																[
+																	
+																	{
+																		_class = "Bone"
+																		name = "foot_L"
+																		origin = 
+																		[
+																			1.909812,
+																			0.000002,
+																			-0.000002,
+																		]
+																		angles = 
+																		[
+																			5.729294,
+																			48.137750,
+																			-1.000798,
+																		]
+																		do_not_discard = true
+																		children = 
+																		[
+																			
+																			{
+																				_class = "Bone"
+																				name = "pinky_0_L"
+																				origin = 
+																				[
+																					0.646671,
+																					-0.048525,
+																					-0.471815,
+																				]
+																				angles = 
+																				[
+																					21.610170,
+																					17.218460,
+																					5.540545,
+																				]
+																				do_not_discard = true
+																				children = 
+																				[
+																					
+																					{
+																						_class = "Bone"
+																						name = "pinky_1_L"
+																						origin = 
+																						[
+																							0.471029,
+																							0.000001,
+																							-0.000002,
+																						]
+																						angles = 
+																						[
+																							0.764488,
+																							-2.694512,
+																							-0.046854,
+																						]
+																						do_not_discard = true
+																					},
+																				]
+																			},
+																			
+																			{
+																				_class = "Bone"
+																				name = "middle_0_L"
+																				origin = 
+																				[
+																					0.775915,
+																					0.000002,
+																					-0.000002,
+																				]
+																				angles = 
+																				[
+																					-6.090942,
+																					15.004880,
+																					5.406924,
+																				]
+																				do_not_discard = true
+																				children = 
+																				[
+																					
+																					{
+																						_class = "Bone"
+																						name = "middle_1_L"
+																						origin = 
+																						[
+																							0.553598,
+																							0.000001,
+																							-0.000005,
+																						]
+																						angles = 
+																						[
+																							0.381337,
+																							-10.906190,
+																							-0.098329,
+																						]
+																						do_not_discard = true
+																					},
+																				]
+																			},
+																			
+																			{
+																				_class = "Bone"
+																				name = "index_0_L"
+																				origin = 
+																				[
+																					0.600485,
+																					-0.110999,
+																					0.478384,
+																				]
+																				angles = 
+																				[
+																					-32.693010,
+																					9.045361,
+																					8.312490,
+																				]
+																				do_not_discard = true
+																				children = 
+																				[
+																					
+																					{
+																						_class = "Bone"
+																						name = "index_1_L"
+																						origin = 
+																						[
+																							0.422691,
+																							0.000001,
+																							-0.000006,
+																						]
+																						angles = 
+																						[
+																							1.842003,
+																							-6.765112,
+																							-0.982782,
+																						]
+																						do_not_discard = true
+																					},
+																				]
+																			},
+																		]
+																	},
+																	
+																	{
+																		_class = "Bone"
+																		name = "talon_0_L"
+																		origin = 
+																		[
+																			1.667100,
+																			-0.464538,
+																			-0.084402,
+																		]
+																		angles = 
+																		[
+																			12.004190,
+																			-71.661160,
+																			179.194000,
+																		]
+																		do_not_discard = true
+																	},
+																]
+															},
+														]
+													},
+												]
+											},
+											
+											{
+												_class = "Bone"
+												name = "leg_0_R"
+												origin = 
+												[
+													0.495987,
+													0.553572,
+													1.464121,
+												]
+												angles = 
+												[
+													13.991910,
+													-37.462210,
+													152.141500,
+												]
+												do_not_discard = true
+												children = 
+												[
+													
+													{
+														_class = "Bone"
+														name = "leg_1_R"
+														origin = 
+														[
+															-2.674543,
+															-0.000002,
+															0.000001,
+														]
+														angles = 
+														[
+															-0.000013,
+															58.782970,
+															0.000008,
+														]
+														do_not_discard = true
+														children = 
+														[
+															
+															{
+																_class = "Bone"
+																name = "leg_2_R"
+																origin = 
+																[
+																	-3.131384,
+																	-0.000000,
+																	0.000001,
+																]
+																angles = 
+																[
+																	-4.584151,
+																	-24.765250,
+																	-165.928100,
+																]
+																do_not_discard = true
+																children = 
+																[
+																	
+																	{
+																		_class = "Bone"
+																		name = "foot_R"
+																		origin = 
+																		[
+																			-1.909814,
+																			-0.000002,
+																			0.000003,
+																		]
+																		angles = 
+																		[
+																			5.729299,
+																			48.137750,
+																			-1.000766,
+																		]
+																		do_not_discard = true
+																		children = 
+																		[
+																			
+																			{
+																				_class = "Bone"
+																				name = "pinky_0_R"
+																				origin = 
+																				[
+																					-0.646671,
+																					0.048525,
+																					0.471818,
+																				]
+																				angles = 
+																				[
+																					21.610180,
+																					17.218440,
+																					5.540526,
+																				]
+																				do_not_discard = true
+																				children = 
+																				[
+																					
+																					{
+																						_class = "Bone"
+																						name = "pinky_1_R"
+																						origin = 
+																						[
+																							-0.471028,
+																							-0.000001,
+																							0.000003,
+																						]
+																						angles = 
+																						[
+																							0.764496,
+																							-2.694516,
+																							-0.046824,
+																						]
+																						do_not_discard = true
+																					},
+																				]
+																			},
+																			
+																			{
+																				_class = "Bone"
+																				name = "middle_0_R"
+																				origin = 
+																				[
+																					-0.775913,
+																					-0.000002,
+																					0.000000,
+																				]
+																				angles = 
+																				[
+																					-6.090930,
+																					15.004880,
+																					5.406930,
+																				]
+																				do_not_discard = true
+																				children = 
+																				[
+																					
+																					{
+																						_class = "Bone"
+																						name = "middle_1_R"
+																						origin = 
+																						[
+																							-0.553600,
+																							0.000000,
+																							0.000005,
+																						]
+																						angles = 
+																						[
+																							0.381331,
+																							-10.906190,
+																							-0.098360,
+																						]
+																						do_not_discard = true
+																					},
+																				]
+																			},
+																			
+																			{
+																				_class = "Bone"
+																				name = "index_0_R"
+																				origin = 
+																				[
+																					-0.600483,
+																					0.111000,
+																					-0.478383,
+																				]
+																				angles = 
+																				[
+																					-32.693020,
+																					9.045375,
+																					8.312469,
+																				]
+																				do_not_discard = true
+																				children = 
+																				[
+																					
+																					{
+																						_class = "Bone"
+																						name = "index_1_R"
+																						origin = 
+																						[
+																							-0.422693,
+																							-0.000002,
+																							0.000003,
+																						]
+																						angles = 
+																						[
+																							1.841996,
+																							-6.765117,
+																							-0.982762,
+																						]
+																						do_not_discard = true
+																					},
+																				]
+																			},
+																		]
+																	},
+																	
+																	{
+																		_class = "Bone"
+																		name = "talon_0_R"
+																		origin = 
+																		[
+																			-1.667101,
+																			0.464539,
+																			0.084397,
+																		]
+																		angles = 
+																		[
+																			12.004190,
+																			-71.661160,
+																			179.194000,
+																		]
+																		do_not_discard = true
+																	},
+																]
+															},
+														]
+													},
+												]
+											},
+										]
+									},
+								]
+							},
+						]
+					},
+				]
+			},
+		]
+	}
+}

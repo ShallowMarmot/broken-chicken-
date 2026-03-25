@@ -1,0 +1,246 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc28:version{fb63b6ca-f435-4aa0-a2c7-c66ddc651dca} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			
+			{
+				_class = "BoneMarkupList"
+				children = 
+				[
+				]
+				bone_cull_type = "None"
+			},
+			
+			{
+				_class = "RenderMeshList"
+				children = 
+				[
+					
+					{
+						_class = "RenderMeshFile"
+						name = "feather_0shape"
+						filename = "models/chicken/feather_catalan_feather_0shape.dmx"
+					},
+					
+					{
+						_class = "RenderMeshFile"
+						name = "feather_1shape"
+						filename = "models/chicken/feather_catalan_feather_1shape1.dmx"
+					},
+					
+					{
+						_class = "RenderMeshFile"
+						name = "feather_2shape"
+						filename = "models/chicken/feather_catalan_feather_2shape2.dmx"
+					},
+					
+					{
+						_class = "RenderMeshFile"
+						name = "feather_3shape"
+						filename = "models/chicken/feather_catalan_feather_3shape3.dmx"
+					},
+					
+					{
+						_class = "RenderMeshFile"
+						name = "feather_4shape"
+						filename = "models/chicken/feather_catalan_feather_4shape4.dmx"
+					},
+					
+					{
+						_class = "RenderMeshFile"
+						name = "feather_5shape"
+						filename = "models/chicken/feather_catalan_feather_5shape5.dmx"
+					},
+				]
+			},
+			
+			{
+				_class = "BodyGroupList"
+				children = 
+				[
+					
+					{
+						_class = "BodyGroup"
+						name = "bodygroup"
+						children = 
+						[
+							
+							{
+								_class = "BodyGroupChoice"
+								meshes = 
+								[
+								]
+							},
+							
+							{
+								_class = "BodyGroupChoice"
+								meshes = 
+								[
+									"feather_0shape",
+								]
+							},
+							
+							{
+								_class = "BodyGroupChoice"
+								meshes = 
+								[
+									"feather_1shape",
+								]
+							},
+							
+							{
+								_class = "BodyGroupChoice"
+								meshes = 
+								[
+									"feather_2shape",
+								]
+							},
+							
+							{
+								_class = "BodyGroupChoice"
+								meshes = 
+								[
+									"feather_3shape",
+								]
+							},
+							
+							{
+								_class = "BodyGroupChoice"
+								meshes = 
+								[
+									"feather_4shape",
+								]
+							},
+							
+							{
+								_class = "BodyGroupChoice"
+								meshes = 
+								[
+									"feather_5shape",
+								]
+							},
+						]
+					},
+				]
+			},
+			
+			{
+				_class = "Skeleton"
+				children = 
+				[
+					
+					{
+						_class = "Bone"
+						name = "feather_0_joint"
+						origin = 
+						[
+							0.000000,
+							0.000000,
+							0.000000,
+						]
+						angles = 
+						[
+							0.000000,
+							90.000000,
+							90.000000,
+						]
+						do_not_discard = true
+					},
+					
+					{
+						_class = "Bone"
+						name = "feather_1_joint"
+						origin = 
+						[
+							0.000000,
+							0.000000,
+							0.000000,
+						]
+						angles = 
+						[
+							0.000000,
+							90.000000,
+							90.000000,
+						]
+						do_not_discard = true
+					},
+					
+					{
+						_class = "Bone"
+						name = "feather_2_joint"
+						origin = 
+						[
+							0.000000,
+							0.000000,
+							0.000000,
+						]
+						angles = 
+						[
+							0.000000,
+							90.000000,
+							90.000000,
+						]
+						do_not_discard = true
+					},
+					
+					{
+						_class = "Bone"
+						name = "feather_3_joint"
+						origin = 
+						[
+							0.000000,
+							0.000000,
+							0.000000,
+						]
+						angles = 
+						[
+							0.000000,
+							90.000000,
+							90.000000,
+						]
+						do_not_discard = true
+					},
+					
+					{
+						_class = "Bone"
+						name = "feather_4_joint"
+						origin = 
+						[
+							0.000000,
+							0.000000,
+							0.000000,
+						]
+						angles = 
+						[
+							0.000000,
+							90.000000,
+							90.000000,
+						]
+						do_not_discard = true
+					},
+					
+					{
+						_class = "Bone"
+						name = "feather_5_joint"
+						origin = 
+						[
+							0.000000,
+							0.000000,
+							0.000000,
+						]
+						angles = 
+						[
+							0.000000,
+							90.000000,
+							90.000000,
+						]
+						do_not_discard = true
+					},
+				]
+			},
+		]
+	}
+}

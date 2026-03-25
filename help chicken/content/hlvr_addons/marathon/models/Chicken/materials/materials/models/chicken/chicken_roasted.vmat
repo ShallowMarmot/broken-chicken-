@@ -1,0 +1,27 @@
+"Layer0"
+{
+	"shader"	"csgo_complex.vfx"
+	"g_bFogEnabled"	"1"
+	"g_nScaleTexCoordUByModelScaleAxis"	"0"
+	"g_nScaleTexCoordVByModelScaleAxis"	"0"
+	"g_nTextureAddressModeU"	"0"
+	"g_nTextureAddressModeV"	"0"
+	"g_flMetalness"	"0.2"
+	"g_flModelTintAmount"	"1"
+	"g_flTexCoordRotation"	"0"
+	"g_vColorTint"	"[1.000000 1.000000 1.000000 0.000000]"
+	"g_vTexCoordCenter"	"[0.500000 0.500000 0.000000 0.000000]"
+	"g_vTexCoordOffset"	"[0.000000 0.000000 0.000000 0.000000]"
+	"g_vTexCoordScale"	"[1.000000 1.000000 0.000000 0.000000]"
+	"g_vTexCoordScrollSpeed"	"[0.000000 0.000000 0.000000 0.000000]"
+	"TextureAmbientOcclusion"	"materials/models/chicken/chicken_roasted_ao.png"
+	"TextureColor"	"materials/models/chicken/chicken_roasted_color.png"
+	"TextureNormal"	"materials/models/chicken/chicken_roasted_normal.png"
+	"TextureRoughness"	"materials/models/chicken/chicken_roasted_a9d2fbc2_rough.png"
+	"Compiled Textures"
+	{
+		"g_tAmbientOcclusion"	"materials/models/chicken/chicken_roasted_ao_psd_f4d3b19c.vtex"
+		"g_tColor"	"materials/models/chicken/chicken_roasted_color_psd_e42c4396.vtex"
+		"g_tNormal"	"materials/models/chicken/chicken_roasted_normal_psd_a9d2fbc2.vtex"
+	}
+}
